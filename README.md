@@ -11,6 +11,8 @@ Harita üzerinde bir noktaya tıkla, o konuma not ekle. Notlar durumuna göre fa
 
 [Canlı Demo](https://hasankoparan.github.io/note-map/) · [Hata Bildir](https://github.com/HasanKoparan/note-map/issues)
 
+<img src="demo.gif" alt="Note Map demo" width="700">
+
 </div>
 
 ## ✨ Özellikler
