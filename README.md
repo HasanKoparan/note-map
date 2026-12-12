@@ -1,8 +1,17 @@
+<div align="center">
+
 # 🗺️ Note Map
 
-Harita üzerinde konum bazlı not almanı sağlayan bir web uygulaması. Haritada bir noktaya tıklayıp o konuma not ekleyebilir, notlarını listede görebilir ve istediğin notun konumuna harita üzerinde gidebilirsin.
+Harita üzerinde bir noktaya tıkla, o konuma not ekle. Notlar durumuna göre farklı ikonlarla haritada görünür ve tarayıcında saklanır.
 
-🔗 **Canlı Demo:** [hasankoparan.github.io/note-map](https://hasankoparan.github.io/note-map/)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
+![Leaflet](https://img.shields.io/badge/Leaflet-1.9.4-199900?logo=leaflet&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/Map-OpenStreetMap-7EBC6F?logo=openstreetmap&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/Frontend-GitHub_Pages-222222?logo=github&logoColor=white)
+
+[Canlı Demo](https://hasankoparan.github.io/note-map/) · [Hata Bildir](https://github.com/HasanKoparan/note-map/issues)
+
+</div>
 
 ## ✨ Özellikler
 
